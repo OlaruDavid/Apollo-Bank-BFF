@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Apollo.Application/Apollo.Application.csproj" />
+    <Project Path="ApolloBank.Domain/ApolloBank.Domain.csproj" />
+    <Project Path="ApolloBank.Infrastructure/ApolloBank.Infrastructure.csproj" />
+    <Project Path="ApolloBank.Persistence/ApolloBank.Persistence.csproj" />
+    <Project Path="ApolloBank/ApolloBank.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="ApolloBank.UnitTests/ApolloBank.UnitTests.csproj" />
+  </Folder>
+</Solution>
